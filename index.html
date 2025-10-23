@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinterest Desktop Grid Clone</title>
+    
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="#" class="pinterest-logo" title="Главная">
+                <svg viewBox="0 0 24 24" aria-hidden="true" role="img" width="24" height="24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.16 3.25 9.5 7.79 11.23.57.1.78-.25.78-.54v-1.99c-3.15.68-3.81-1.35-3.81-1.35-.52-1.32-1.28-1.67-1.28-1.67-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.25 3.37.95.1-.73.4-1.25.73-1.54C6.18 16.5 3.99 13.72 3.99 9.9c0-2.2.78-4.04 2.07-5.46-.2-.48-.9-2.58.2-5.4C7.03 0 7.7 0 8.5 0c.8 0 1.5.3 2.1.8.8.6 1.7.9 2.5.9.8 0 1.7-.3 2.5-.9.6-.5 1.3-.8 2.1-.8.8 0 1.5.3 2.1.8 1.1 2.8.4 5 0 5.4 1.29 1.42 2.07 3.26 2.07 5.46 0 3.82-2.19 6.6-4.98 7.24.33.29.63.7.73 1.54v2.17c0 .29.21.64.78.54A11.99 11.99 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path></svg>
+            </a>
+            <nav class="main-nav">
+                <a href="#" class="nav-item active">Главная</a>
+                <a href="#" class="nav-item">Создать</a>
+            </nav>
+        </div>
+        <div class="header-center">
+            <input type="search" placeholder="Поиск" class="search-bar">
+        </div>
+        <div class="header-right">
+            <a href="#" class="icon-btn" title="Уведомления">🔔</a>
+            <a href="#" class="icon-btn" title="Сообщения">💬</a>
+            <a href="#" class="profile-btn" title="Профиль">И</a> </div>
+    </header>
+
+    <main class="content-grid">
+        <div class="pin">
+            <img src="download (4).jpeg" alt="Фотография 1">
+            <div class="pin-info">Заголовок Пина 1</div>
+        </div>
+        <div class="pin">
+            <img src="download (6).jpeg" alt="Фотография 2">
+            <div class="pin-info">Заголовок Пина 2</div>
+        </div>
+        <div class="pin">
+            <img src="download (5).jpeg" alt="Фотография 3">
+            <div class="pin-info">Заголовок Пина 3</div>
+        </div>
+        <div class="pin">
+            <img src="download (7).jpeg" alt="Фотография 4">
+            <div class="pin-info">Заголовок Пина 4</div>
+        </div>
+        <div class="pin">
+            <img src="download (8).jpeg" alt="Фотография 5">
+            <div class="pin-info">Заголовок Пина 5</div>
+        </div>
+        <div class="pin">
+            <img src="download (3).jpeg" alt="Фотография 6">
+            <div class="pin-info">Заголовок Пина 6</div>
+        </div>
+        <div class="pin"><img src="Destroy yourself.jpeg" alt="Фото 7"><div class="pin-info">Заголовок Пина 7</div></div>
+        <div class="pin"><img src="now or never_.jpeg" alt="Фото 8"><div class="pin-info">Заголовок Пина 8</div></div>
+        <div class="pin"><img src="download (9).jpeg" alt="Фото 9"><div class="pin-info">Заголовок Пина 9</div></div>
+        <div class="pin"><img src="download (10).jpeg" alt="Фото 10"><div class="pin-info">Заголовок Пина 10</div></div>
+        <div class="pin"><img src="tatum o'shea.jpeg" alt="Фото 11"><div class="pin-info">Заголовок Пина 11</div></div>
+        <div class="pin"><img src="korean orchids stamp.jpeg" alt="Фото 12"><div class="pin-info">Заголовок Пина 12</div></div>
+    </main>
+
+      <style>
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+            background-color: #f7f7f7;
+            color: #111;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        
+        .main-header {
+            display: flex;
+            align-items: center;
+            padding: 8px 16px;
+            background-color: #fff;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            position: sticky; 
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .pinterest-logo {
+            display: block;
+            padding: 8px;
+            margin-right: 4px;
+            border-radius: 50%;
+            transition: background-color 0.2s;
+            line-height: 0; 
+        }
+        
+        .pinterest-logo svg {
+             fill: #E60023;
+        }
+
+        .pinterest-logo:hover {
+            background-color: #e9e9e9;
+        }
+
+        .main-nav {
+            display: flex;
+            margin-left: 8px;
+        }
+
+        .nav-item {
+            padding: 10px 14px;
+            margin: 0 4px;
+            font-weight: bold;
+            border-radius: 24px;
+            transition: background-color 0.2s;
+            white-space: nowrap; 
+        }
+
+        .nav-item:hover {
+            background-color: #e9e9e9;
+        }
+
+        .nav-item.active {
+            background-color: #111;
+            color: #fff;
+        }
+
+        .header-center {
+            flex-grow: 1; 
+            padding: 0 16px;
+            min-width: 200px; 
+        }
+
+        .search-bar {
+            width: 100%;
+            padding: 12px 16px;
+            border: none;
+            border-radius: 30px;
+            background-color: #efefef;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        .search-bar:focus {
+            outline: none;
+            box-shadow: 0 0 0 4px rgba(0, 102, 255, 0.2); 
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .icon-btn {
+            font-size: 20px;
+            padding: 12px;
+            margin: 0 4px;
+            border-radius: 50%;
+            background-color: #fff;
+            transition: background-color 0.2s;
+            line-height: 1; 
+        }
+
+        .icon-btn:hover {
+            background-color: #e9e9e9;
+        }
+
+        .profile-btn {
+            width: 32px;
+            height: 32px;
+            background-color: #333; 
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 16px;
+            margin-left: 8px;
+            cursor: pointer;
+        }
+
+      
+
+        .content-grid {
+            padding: 30px 16px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+            gap: 16px; 
+
+        }
+
+        .pin {
+            background-color: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+            cursor: zoom-in;
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .pin:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transform: scale(1.01);
+        }
+
+        .pin img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .pin-info {
+            padding: 8px 12px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #333;
+        }
+    </style>
+</body>
+</html>
